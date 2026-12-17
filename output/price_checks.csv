@@ -1,0 +1,12 @@
+date,series,check,value,detail
+2026-10-12,NYH ULSD spot,stale price,4.91,unchanged from 2026-10-09
+2026-11-11,NYH ULSD spot,stale price,4.204,unchanged from 2026-11-10
+2026-11-23,curve,butterfly outlier,-0.0237,Jan-Feb-Mar butterfly -0.0237 is 4.5 sd from its mean
+2026-11-24,curve,butterfly outlier,-0.0243,Jan-Feb-Mar butterfly -0.0243 is 3.0 sd from its mean
+2026-11-26,all,no print,,no spot or futures price: market holiday
+2026-12-16,HOF27,repeated volume,43453.0,same volume as the previous session: record may be carried forward
+2026-12-16,HOG27,repeated volume,42606.0,same volume as the previous session: record may be carried forward
+2026-12-16,HOH27,repeated volume,28603.0,same volume as the previous session: record may be carried forward
+2026-12-17,HOF27,thin session,5453.0,"volume 5,453 against a 10-day median of 49,022"
+2026-12-17,HOG27,thin session,9113.0,"volume 9,113 against a 10-day median of 39,292"
+2026-12-17,HOH27,thin session,5887.0,"volume 5,887 against a 10-day median of 25,470"
